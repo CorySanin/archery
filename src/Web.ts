@@ -96,7 +96,6 @@ class Web {
 
         app.set('trust proxy', 1);
         app.set('view engine', 'ejs');
-        app.set('view options', { outputFunctionName: 'echo' });
         app.use('/assets', express.static('assets', { maxAge: '30 days' }));
         app.use(bodyParser.json());
         app.use(bodyParser.urlencoded({ extended: true }));

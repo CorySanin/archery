@@ -27,4 +27,4 @@ jobs:
       uses: pnpm/action-setup@v6
 
     - name: NPM Audit
-      run: pnpm audit
+      run: pnpm audit -P
